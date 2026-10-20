@@ -1,0 +1,240 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\My learning\\code\\dot net framework\\LearnProject\\AssignmentManagementSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8C001153-61E0-C151-7B0A-A2F80D476C0F}|AssignmentManagementSystem\\AssignmentManagementSystem.csproj|e:\\my learning\\code\\dot net framework\\learnproject\\assignmentmanagementsystem\\assignmentmanagementsystem\\repository\\submissionrepositroy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C001153-61E0-C151-7B0A-A2F80D476C0F}|AssignmentManagementSystem\\AssignmentManagementSystem.csproj|solutionrelative:assignmentmanagementsystem\\repository\\submissionrepositroy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C001153-61E0-C151-7B0A-A2F80D476C0F}|AssignmentManagementSystem\\AssignmentManagementSystem.csproj|e:\\my learning\\code\\dot net framework\\learnproject\\assignmentmanagementsystem\\assignmentmanagementsystem\\controllers\\submissioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C001153-61E0-C151-7B0A-A2F80D476C0F}|AssignmentManagementSystem\\AssignmentManagementSystem.csproj|solutionrelative:assignmentmanagementsystem\\controllers\\submissioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C001153-61E0-C151-7B0A-A2F80D476C0F}|AssignmentManagementSystem\\AssignmentManagementSystem.csproj|e:\\my learning\\code\\dot net framework\\learnproject\\assignmentmanagementsystem\\assignmentmanagementsystem\\model\\domain\\submission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C001153-61E0-C151-7B0A-A2F80D476C0F}|AssignmentManagementSystem\\AssignmentManagementSystem.csproj|solutionrelative:assignmentmanagementsystem\\model\\domain\\submission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C001153-61E0-C151-7B0A-A2F80D476C0F}|AssignmentManagementSystem\\AssignmentManagementSystem.csproj|e:\\my learning\\code\\dot net framework\\learnproject\\assignmentmanagementsystem\\assignmentmanagementsystem\\interface\\isubmissionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C001153-61E0-C151-7B0A-A2F80D476C0F}|AssignmentManagementSystem\\AssignmentManagementSystem.csproj|solutionrelative:assignmentmanagementsystem\\interface\\isubmissionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C001153-61E0-C151-7B0A-A2F80D476C0F}|AssignmentManagementSystem\\AssignmentManagementSystem.csproj|e:\\my learning\\code\\dot net framework\\learnproject\\assignmentmanagementsystem\\assignmentmanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C001153-61E0-C151-7B0A-A2F80D476C0F}|AssignmentManagementSystem\\AssignmentManagementSystem.csproj|solutionrelative:assignmentmanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C001153-61E0-C151-7B0A-A2F80D476C0F}|AssignmentManagementSystem\\AssignmentManagementSystem.csproj|e:\\my learning\\code\\dot net framework\\learnproject\\assignmentmanagementsystem\\assignmentmanagementsystem\\controllers\\assignmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C001153-61E0-C151-7B0A-A2F80D476C0F}|AssignmentManagementSystem\\AssignmentManagementSystem.csproj|solutionrelative:assignmentmanagementsystem\\controllers\\assignmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C001153-61E0-C151-7B0A-A2F80D476C0F}|AssignmentManagementSystem\\AssignmentManagementSystem.csproj|e:\\my learning\\code\\dot net framework\\learnproject\\assignmentmanagementsystem\\assignmentmanagementsystem\\model\\domain\\classentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C001153-61E0-C151-7B0A-A2F80D476C0F}|AssignmentManagementSystem\\AssignmentManagementSystem.csproj|solutionrelative:assignmentmanagementsystem\\model\\domain\\classentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C001153-61E0-C151-7B0A-A2F80D476C0F}|AssignmentManagementSystem\\AssignmentManagementSystem.csproj|e:\\my learning\\code\\dot net framework\\learnproject\\assignmentmanagementsystem\\assignmentmanagementsystem\\model\\domain\\assignment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C001153-61E0-C151-7B0A-A2F80D476C0F}|AssignmentManagementSystem\\AssignmentManagementSystem.csproj|solutionrelative:assignmentmanagementsystem\\model\\domain\\assignment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C001153-61E0-C151-7B0A-A2F80D476C0F}|AssignmentManagementSystem\\AssignmentManagementSystem.csproj|e:\\my learning\\code\\dot net framework\\learnproject\\assignmentmanagementsystem\\assignmentmanagementsystem\\model\\domain\\subject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C001153-61E0-C151-7B0A-A2F80D476C0F}|AssignmentManagementSystem\\AssignmentManagementSystem.csproj|solutionrelative:assignmentmanagementsystem\\model\\domain\\subject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C001153-61E0-C151-7B0A-A2F80D476C0F}|AssignmentManagementSystem\\AssignmentManagementSystem.csproj|e:\\my learning\\code\\dot net framework\\learnproject\\assignmentmanagementsystem\\assignmentmanagementsystem\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C001153-61E0-C151-7B0A-A2F80D476C0F}|AssignmentManagementSystem\\AssignmentManagementSystem.csproj|solutionrelative:assignmentmanagementsystem\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C001153-61E0-C151-7B0A-A2F80D476C0F}|AssignmentManagementSystem\\AssignmentManagementSystem.csproj|e:\\my learning\\code\\dot net framework\\learnproject\\assignmentmanagementsystem\\assignmentmanagementsystem\\model\\domain\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C001153-61E0-C151-7B0A-A2F80D476C0F}|AssignmentManagementSystem\\AssignmentManagementSystem.csproj|solutionrelative:assignmentmanagementsystem\\model\\domain\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C001153-61E0-C151-7B0A-A2F80D476C0F}|AssignmentManagementSystem\\AssignmentManagementSystem.csproj|e:\\my learning\\code\\dot net framework\\learnproject\\assignmentmanagementsystem\\assignmentmanagementsystem\\model\\domain\\studentenrollment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C001153-61E0-C151-7B0A-A2F80D476C0F}|AssignmentManagementSystem\\AssignmentManagementSystem.csproj|solutionrelative:assignmentmanagementsystem\\model\\domain\\studentenrollment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C001153-61E0-C151-7B0A-A2F80D476C0F}|AssignmentManagementSystem\\AssignmentManagementSystem.csproj|e:\\my learning\\code\\dot net framework\\learnproject\\assignmentmanagementsystem\\assignmentmanagementsystem\\model\\dto\\commondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C001153-61E0-C151-7B0A-A2F80D476C0F}|AssignmentManagementSystem\\AssignmentManagementSystem.csproj|solutionrelative:assignmentmanagementsystem\\model\\dto\\commondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 12,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AssignmentController.cs",
+              "DocumentMoniker": "E:\\My learning\\code\\dot net framework\\LearnProject\\AssignmentManagementSystem\\AssignmentManagementSystem\\Controllers\\AssignmentController.cs",
+              "RelativeDocumentMoniker": "AssignmentManagementSystem\\Controllers\\AssignmentController.cs",
+              "ToolTip": "E:\\My learning\\code\\dot net framework\\LearnProject\\AssignmentManagementSystem\\AssignmentManagementSystem\\Controllers\\AssignmentController.cs",
+              "RelativeToolTip": "AssignmentManagementSystem\\Controllers\\AssignmentController.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAkwCoAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-13T07:10:41.764Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CommonDto.cs",
+              "DocumentMoniker": "E:\\My learning\\code\\dot net framework\\LearnProject\\AssignmentManagementSystem\\AssignmentManagementSystem\\Model\\DTO\\CommonDto.cs",
+              "RelativeDocumentMoniker": "AssignmentManagementSystem\\Model\\DTO\\CommonDto.cs",
+              "ToolTip": "E:\\My learning\\code\\dot net framework\\LearnProject\\AssignmentManagementSystem\\AssignmentManagementSystem\\Model\\DTO\\CommonDto.cs",
+              "RelativeToolTip": "AssignmentManagementSystem\\Model\\DTO\\CommonDto.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAA2wC4AAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-15T09:36:44.437Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Submission.cs",
+              "DocumentMoniker": "E:\\My learning\\code\\dot net framework\\LearnProject\\AssignmentManagementSystem\\AssignmentManagementSystem\\Model\\Domain\\Submission.cs",
+              "RelativeDocumentMoniker": "AssignmentManagementSystem\\Model\\Domain\\Submission.cs",
+              "ToolTip": "E:\\My learning\\code\\dot net framework\\LearnProject\\AssignmentManagementSystem\\AssignmentManagementSystem\\Model\\Domain\\Submission.cs",
+              "RelativeToolTip": "AssignmentManagementSystem\\Model\\Domain\\Submission.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAswAkAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-15T10:43:26.964Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ISubmissionRepository.cs",
+              "DocumentMoniker": "E:\\My learning\\code\\dot net framework\\LearnProject\\AssignmentManagementSystem\\AssignmentManagementSystem\\Interface\\ISubmissionRepository.cs",
+              "RelativeDocumentMoniker": "AssignmentManagementSystem\\Interface\\ISubmissionRepository.cs",
+              "ToolTip": "E:\\My learning\\code\\dot net framework\\LearnProject\\AssignmentManagementSystem\\AssignmentManagementSystem\\Interface\\ISubmissionRepository.cs",
+              "RelativeToolTip": "AssignmentManagementSystem\\Interface\\ISubmissionRepository.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAA9wAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-20T16:32:02.304Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "E:\\My learning\\code\\dot net framework\\LearnProject\\AssignmentManagementSystem\\AssignmentManagementSystem\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "AssignmentManagementSystem\\Data\\AppDbContext.cs",
+              "ToolTip": "E:\\My learning\\code\\dot net framework\\LearnProject\\AssignmentManagementSystem\\AssignmentManagementSystem\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "AssignmentManagementSystem\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAMsAAAAAAAAAAAAswAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-20T16:07:19.698Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Subject.cs",
+              "DocumentMoniker": "E:\\My learning\\code\\dot net framework\\LearnProject\\AssignmentManagementSystem\\AssignmentManagementSystem\\Model\\Domain\\Subject.cs",
+              "RelativeDocumentMoniker": "AssignmentManagementSystem\\Model\\Domain\\Subject.cs",
+              "ToolTip": "E:\\My learning\\code\\dot net framework\\LearnProject\\AssignmentManagementSystem\\AssignmentManagementSystem\\Model\\Domain\\Subject.cs",
+              "RelativeToolTip": "AssignmentManagementSystem\\Model\\Domain\\Subject.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAiwAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-20T16:05:02.164Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Assignment.cs",
+              "DocumentMoniker": "E:\\My learning\\code\\dot net framework\\LearnProject\\AssignmentManagementSystem\\AssignmentManagementSystem\\Model\\Domain\\Assignment.cs",
+              "RelativeDocumentMoniker": "AssignmentManagementSystem\\Model\\Domain\\Assignment.cs",
+              "ToolTip": "E:\\My learning\\code\\dot net framework\\LearnProject\\AssignmentManagementSystem\\AssignmentManagementSystem\\Model\\Domain\\Assignment.cs",
+              "RelativeToolTip": "AssignmentManagementSystem\\Model\\Domain\\Assignment.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAkwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-20T16:04:55.564Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Student.cs",
+              "DocumentMoniker": "E:\\My learning\\code\\dot net framework\\LearnProject\\AssignmentManagementSystem\\AssignmentManagementSystem\\Model\\Domain\\Student.cs",
+              "RelativeDocumentMoniker": "AssignmentManagementSystem\\Model\\Domain\\Student.cs",
+              "ToolTip": "E:\\My learning\\code\\dot net framework\\LearnProject\\AssignmentManagementSystem\\AssignmentManagementSystem\\Model\\Domain\\Student.cs",
+              "RelativeToolTip": "AssignmentManagementSystem\\Model\\Domain\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-20T16:04:47.897Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "StudentEnrollment.cs",
+              "DocumentMoniker": "E:\\My learning\\code\\dot net framework\\LearnProject\\AssignmentManagementSystem\\AssignmentManagementSystem\\Model\\Domain\\StudentEnrollment.cs",
+              "RelativeDocumentMoniker": "AssignmentManagementSystem\\Model\\Domain\\StudentEnrollment.cs",
+              "ToolTip": "E:\\My learning\\code\\dot net framework\\LearnProject\\AssignmentManagementSystem\\AssignmentManagementSystem\\Model\\Domain\\StudentEnrollment.cs",
+              "RelativeToolTip": "AssignmentManagementSystem\\Model\\Domain\\StudentEnrollment.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-20T16:03:46.054Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\My learning\\code\\dot net framework\\LearnProject\\AssignmentManagementSystem\\AssignmentManagementSystem\\Program.cs",
+              "RelativeDocumentMoniker": "AssignmentManagementSystem\\Program.cs",
+              "ToolTip": "E:\\My learning\\code\\dot net framework\\LearnProject\\AssignmentManagementSystem\\AssignmentManagementSystem\\Program.cs",
+              "RelativeToolTip": "AssignmentManagementSystem\\Program.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABgAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-15T16:59:17.857Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SubmissionRepositroy.cs",
+              "DocumentMoniker": "E:\\My learning\\code\\dot net framework\\LearnProject\\AssignmentManagementSystem\\AssignmentManagementSystem\\Repository\\SubmissionRepositroy.cs",
+              "RelativeDocumentMoniker": "AssignmentManagementSystem\\Repository\\SubmissionRepositroy.cs",
+              "ToolTip": "E:\\My learning\\code\\dot net framework\\LearnProject\\AssignmentManagementSystem\\AssignmentManagementSystem\\Repository\\SubmissionRepositroy.cs",
+              "RelativeToolTip": "AssignmentManagementSystem\\Repository\\SubmissionRepositroy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-15T16:50:28.192Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ClassEntity.cs",
+              "DocumentMoniker": "E:\\My learning\\code\\dot net framework\\LearnProject\\AssignmentManagementSystem\\AssignmentManagementSystem\\Model\\Domain\\ClassEntity.cs",
+              "RelativeDocumentMoniker": "AssignmentManagementSystem\\Model\\Domain\\ClassEntity.cs",
+              "ToolTip": "E:\\My learning\\code\\dot net framework\\LearnProject\\AssignmentManagementSystem\\AssignmentManagementSystem\\Model\\Domain\\ClassEntity.cs",
+              "RelativeToolTip": "AssignmentManagementSystem\\Model\\Domain\\ClassEntity.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-15T16:45:22.291Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SubmissionController.cs",
+              "DocumentMoniker": "E:\\My learning\\code\\dot net framework\\LearnProject\\AssignmentManagementSystem\\AssignmentManagementSystem\\Controllers\\SubmissionController.cs",
+              "RelativeDocumentMoniker": "AssignmentManagementSystem\\Controllers\\SubmissionController.cs",
+              "ToolTip": "E:\\My learning\\code\\dot net framework\\LearnProject\\AssignmentManagementSystem\\AssignmentManagementSystem\\Controllers\\SubmissionController.cs",
+              "RelativeToolTip": "AssignmentManagementSystem\\Controllers\\SubmissionController.cs",
+              "ViewState": "AgIAAJoAAAAAAAAAAAArwJAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-15T11:02:46.835Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
