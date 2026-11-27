@@ -33,6 +33,17 @@ namespace AssignmentManagementSystem.Repository
             return submission;
         }
 
+        public async Task<Submission> DeleteAsync(Guid id)
+        {
+            var existingSubmission = await appDbContext.Submissions.FirstOrDefaultAsync(x => x.Id == id);
+
+            if (existingSubmission == null) return null;
+
+            appDbContext.Submissions.Remove(existingSubmission);
+            await appDbContext.SaveChangesAsync();
+            return existingSubmission;
+        }
+
         public async Task<List<Submission>> GetAllAsync()
         {
             return await appDbContext.Submissions.Include(s => s.Assignment).ThenInclude(a => a.ClassEntity)   

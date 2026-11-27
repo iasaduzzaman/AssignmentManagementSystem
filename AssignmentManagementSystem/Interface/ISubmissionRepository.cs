@@ -10,6 +10,7 @@ namespace AssignmentManagementSystem.Interface
         Task<Submission?> GetExistingAsync(Guid assignmentId, Guid studentId);
         Task<Submission?> GradeAsync(Guid id, int marks, string? feedback, Guid teacherId);
         Task<Submission?> ChangeStatusAsync(Guid id, SubmissionStatus status);
+        Task<Submission> DeleteAsync(Guid id);
 
     }
 }

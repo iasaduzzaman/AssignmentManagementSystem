@@ -31,7 +31,7 @@ namespace AssignmentManagementSystem.Repository
             }
 
             appDbContext.Assignments.Remove(existingAssingment);
-            appDbContext.SaveChanges();
+            await appDbContext.SaveChangesAsync();
 
             return existingAssingment;
         }

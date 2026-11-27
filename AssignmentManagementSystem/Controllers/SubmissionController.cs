@@ -200,6 +200,19 @@ namespace AssignmentManagementSystem.Controllers
             return Ok(new { message = "Status পরিবর্তন হয়েছে।", status = submission.Status.ToString() });
         }
 
+        [HttpDelete]
+        [Route("{id:Guid}")]
+        public async Task<IActionResult> Delete([FromRoute] Guid id)
+        {
+            var submissionDomain = await submissionRepository.DeleteAsync(id);
 
+            if (submissionDomain == null)
+            {
+                return NotFound(new { message = "Submission পাওয়া যায়নি।" });
+            }
+            
+            return Ok(new { message = "Submission ডিলিট হয়েছে।" });
+        }
+       
     }
 }

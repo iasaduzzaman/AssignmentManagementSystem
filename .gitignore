@@ -1,0 +1,16 @@
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# .NET build files
+**/bin/
+**/obj/
+
+# User-specific files
+*.rsuser
+
+# Temporary files
+*.cache
+*.vsidx
